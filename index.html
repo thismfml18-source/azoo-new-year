@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#190d2b">
+<title>For Azooo 💙</title>
+<style>
+:root{--pink:#ff9fc9;--lav:#c9b4ff;--night:#170d2a;--white:#fff8fc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--white);font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 15% 12%,#65386f 0,transparent 34%),radial-gradient(circle at 88% 78%,#713657 0,transparent 32%),linear-gradient(145deg,#130b25,#29143c 58%,#160b28)}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;width:min(100% - 28px,560px);margin:0 auto;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:28px 0}
+.top{display:flex;justify-content:space-between;align-items:center;margin:0 5px 13px;color:#f0dff2;font-size:11px;letter-spacing:1.8px;text-transform:uppercase}
+.pill{border:1px solid #ffffff30;border-radius:99px;padding:7px 11px;background:#ffffff0c}
+.card{position:relative;text-align:center;min-height:440px;padding:clamp(23px,6vw,38px);display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #ffffff30;border-radius:28px;background:linear-gradient(145deg,#ffffff20,#ffffff09);box-shadow:0 25px 90px #08031180;backdrop-filter:blur(13px);overflow:hidden}
+.emoji{font-size:58px;line-height:1.2;margin-bottom:14px;filter:drop-shadow(0 7px 18px #ff8dc755)}
+h1{font-family:Georgia,serif;font-weight:600;font-size:clamp(30px,8vw,44px);line-height:1.13;margin:0 0 15px}
+p{color:#f0e2f1;line-height:1.7;font-size:15px;max-width:440px;margin:0 0 22px;white-space:pre-line}
+button{border:0;border-radius:999px;padding:13px 21px;margin:5px;font-size:15px;font-weight:750;cursor:pointer;color:#39182f;background:linear-gradient(100deg,#ff9fc9,#ffe0ed);box-shadow:0 8px 25px #ff78b544;transition:transform .18s,filter .18s}
+button:active{transform:scale(.96)}
+button:hover{filter:brightness(1.06)}
+.secondary{color:white;background:#ffffff13;border:1px solid #ffffff40;box-shadow:none}
+.btnrow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;min-height:54px;width:100%}
+#yes{position:relative;z-index:2}
+.hint{font-size:12px;color:#d6c3df;margin-top:14px;min-height:18px}
+.progress{height:4px;border-radius:10px;background:#ffffff20;margin-top:16px;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#ff8cbe,#c8a5ff);transition:width .4s}
+.page{display:none}.page.active{display:flex;animation:appear .55s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(13px) scale(.985)}to{opacity:1;transform:none}}
+.wish{font-family:Georgia,serif;font-size:17px;line-height:1.85;color:#fff1f8;white-space:pre-wrap;text-align:center}
+.media-card{width:100%;max-width:420px;border-radius:22px;overflow:hidden;border:2px solid #ffffff55;box-shadow:0 15px 45px #0005;background:#160d24}
+video{display:block;width:100%;max-height:56vh;background:#10091b}
+.media-note{font-size:13px;color:#f4d9e9;margin:12px 0 0}
+.love{font-family:Georgia,serif;font-size:clamp(17px,4.6vw,21px);line-height:1.9;white-space:pre-wrap;color:#fff0f7}
+.celebrate-title{font-size:clamp(36px,10vw,58px);background:linear-gradient(100deg,#fff,#ffc1dc,#d6c2ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px #ff9bc655}
+#nextCelebration{margin-top:15px}
+.fall{position:fixed;top:-35px;left:0;z-index:4;pointer-events:none;animation:fall linear forwards;filter:drop-shadow(0 2px 8px #ff8dbb66)}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(560deg);opacity:.05}}
+.spark{position:fixed;z-index:5;pointer-events:none;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 12px 4px #ffd0e6;animation:burst 1s ease-out forwards}
+@keyframes burst{from{transform:scale(.2);opacity:1}to{transform:translate(var(--x),var(--y)) scale(1.5);opacity:0}}
+@media(max-width:390px){.card{min-height:410px}.emoji{font-size:50px}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main class="wrap">
+  <div class="top"><span>✨ a little something for you</span><span class="pill">made with love 💙</span></div>
+
+  <section class="card page active" id="page0">
+    <div class="emoji">🥺💗</div>
+    <h1>Do you love me?</h1>
+    <p>Think very carefully before you answer… 👀</p>
+    <div class="btnrow" id="questionButtons">
+      <button id="yes" type="button">YES ❤️</button>
+      <button class="secondary" id="no" type="button">NO 🙄</button>
+    </div>
+    <div class="hint" id="questionHint">Choose wisely, Azooo…</div>
+  </section>
+
+  <section class="card page" id="page1">
+    <div class="emoji">💌</div>
+    <h1>To my sweetest girl…</h1>
+    <div class="wish">I met you and we started chattinggg and founddd outt that youu aree thee sweetest person in this planet. 💖💖💖💖💖
+Such a lovelyyy person you are with jealousy and cuteness overloadedd.
+Nothing to sayy moree cause my actions will speak louder than my wordsss. 💗💗💗💗💗
+
+I wishhh you a Veryyy Happyy Neww Yearrr as I step in this yearr with youuu, my beloved Azooo. 💙💙💙💙💙</div>
+    <div class="btnrow"><button onclick="showPage(2)">NEXT ➜</button></div>
+    <div class="hint">A little message from my heart 💗</div>
+  </section>
+
+  <section class="card page" id="page2">
+    <div class="emoji">🌸💞🌸</div>
+    <h1>Just for you, Azooo</h1>
+    <div class="media-card">
+      <video id="herVideo" controls playsinline preload="metadata">
+        <source src="assets/azoo-video.mp4" type="video/mp4">
+        Your browser does not support this video.
+      </video>
+    </div>
+    <p class="media-note">Tap play to hear it, sweetheart. 💙</p>
+    <div class="btnrow"><button onclick="showPage(3)">NEXT ➜</button></div>
+    <div class="hint">A little shower of love, just for you 🌸</div>
+  </section>
+
+  <section class="card page" id="page3">
+    <div class="emoji">💗</div>
+    <h1>One thing I want you to know…</h1>
+    <div class="love">I loveee youuu soooo muchhhh my girlll, beyonddd yourrr imaginationnn💗💙💗💙💗💙
+You musttt be sleepinggg and I wish you have a very beautiful sleeep likeee youuu.❤️❤️
+You the prettiest creation of God.🫂🫂
+Sooo muchhh lovee to youuuu. 😽😽😽😋Mwahhhhhhhhss😽😽😽😋😋😘😘😘😘</div>
+    <div class="btnrow"><button onclick="showPage(4)">NEXT ➜</button></div>
+    <div class="hint">Mwahhhhh! 😽💋</div>
+  </section>
+
+  <section class="card page" id="page4">
+    <div class="emoji">🎆💖🎇</div>
+    <h1 class="celebrate-title">HAPPY NEW YEAR,<br>AZOOO!</h1>
+    <p>May your year sparkle with happiness, laughter, love and all the beautiful things you deserve. 💙</p>
+    <div class="btnrow"><button id="nextCelebration" onclick="grandCelebration()">LET'S CELEBRATE! 🎉</button></div>
+    <div class="hint" id="finalHint">Sending you the biggest hug and a million kisses. 💋</div>
+  </section>
+  <div class="progress"><div id="bar"></div></div>
+</main>
+
+<script>
+let yesAttempts=0;
+const yes=document.getElementById('yes');
+const hint=document.getElementById('questionHint');
+function moveYes(){
+  yesAttempts++;
+  if(yesAttempts<=3){
+    const area=document.getElementById('questionButtons');
+    const maxX=Math.max(0,Math.min(145,area.clientWidth/2-yes.offsetWidth/2));
+    const maxY=38;
+    yes.style.position='relative';
+    yes.style.left=(Math.random()*2-1)*maxX+'px';
+    yes.style.top=(Math.random()*2-1)*maxY+'px';
+    hint.textContent=["Hehe, too slow! 😜","Not that easy, Azooo! 😂","Okay okay… one last try! 👀"][yesAttempts-1];
+    return;
+  }
+  showPage(1);
+}
+yes.addEventListener('click',moveYes);
+document.getElementById('no').addEventListener('click',()=>{
+  hint.textContent="Wrong answer detected. Please reconsider. 😂💗";
+  burstHearts(5);
+});
+function showPage(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page'+n).classList.add('active');
+  document.getElementById('bar').style.width=(n/4*100)+'%';
+  if(n===2){startShower();const v=document.getElementById('herVideo');v.currentTime=0;}
+  if(n===4){startShower();grandCelebration();}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+let showerTimer=null;
+function startShower(){
+  if(showerTimer)return;
+  showerTimer=setInterval(()=>dropOne(),240);
+}
+function dropOne(){
+  const el=document.createElement('span');el.className='fall';
+  const symbols=['🌸','💗','💖','💕','🌷','✨','🩷'];
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.fontSize=(16+Math.random()*20)+'px';
+  el.style.setProperty('--drift',(Math.random()*180-90)+'px');
+  el.style.animationDuration=(4+Math.random()*4)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),8500);
+}
+function burstHearts(count=20){
+  for(let i=0;i<count;i++){
+    const el=document.createElement('span');el.className='fall';el.textContent=['💗','💖','💕','✨'][Math.floor(Math.random()*4)];
+    el.style.left=(20+Math.random()*60)+'vw';el.style.fontSize=(18+Math.random()*22)+'px';
+    el.style.setProperty('--drift',(Math.random()*320-160)+'px');el.style.animationDuration=(3+Math.random()*3)+'s';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),7000);
+  }
+}
+function fireworks(){
+  for(let j=0;j<5;j++){
+    const cx=10+Math.random()*80,cy=12+Math.random()*55;
+    for(let i=0;i<22;i++){
+      const s=document.createElement('i');s.className='spark';s.style.left=cx+'vw';s.style.top=cy+'vh';
+      const a=Math.PI*2*i/22,dist=35+Math.random()*85;
+      s.style.setProperty('--x',Math.cos(a)*dist+'px');s.style.setProperty('--y',Math.sin(a)*dist+'px');
+      document.body.appendChild(s);setTimeout(()=>s.remove(),1100);
+    }
+  }
+}
+let celebrationStarted=false;
+function grandCelebration(){
+  fireworks();burstHearts(32);
+  if(!celebrationStarted){celebrationStarted=true;setInterval(fireworks,1900);startShower();}
+  document.getElementById('finalHint').textContent="More fireworks, more hearts, and endless love for you, Azooo! 💙";
+}
+</script>
+</body>
+</html>
